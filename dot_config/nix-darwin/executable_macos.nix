@@ -56,7 +56,6 @@
 
     casks = [
      "nikitabobko/tap/aerospace" #trying out hyprspace
-     #"alt-tab" replacing with something else
      "MateoCerquetella/barik-enhanced/barik-enhanced" # active fork of abandoned mocki-toki/barik; keeps aerospace + original config schema
      "bluesnooze"
      "clop" # <-- macos image clipboard compression
