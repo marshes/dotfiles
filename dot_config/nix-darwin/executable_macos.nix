@@ -22,7 +22,6 @@
      jq # to search json files through commandline
      micro # easier to use nano
      fastfetch # system info (replaced neofetch, which was removed from nixpkgs as unmaintained)
-     pay-respects # fix typos quickly / update of thefuck
      ripgrep
      wget #...wget
      zoxide # to quickly jump to directories -replaces cd
@@ -139,9 +138,6 @@
 
       #p10k config
       [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
-
-      # pay respects -the updated thefuck
-      eval "$(${pkgs.pay-respects}/bin/pay-respects zsh --alias)"
 
       # Zoxide
       eval "$(${pkgs.zoxide}/bin/zoxide init zsh)"
