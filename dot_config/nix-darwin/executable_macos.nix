@@ -64,7 +64,6 @@
      "ghostty"
      "hammerspoon"
      "imageoptim"
-     "jordanbaird-ice@beta"
      "mac-mouse-fix@2" # @2 to keep it to version 2.2.5 which is free
      "notunes"
      "obsidian"
@@ -76,6 +75,7 @@
      "shottr"
      "spotify"
      "sublime-text"
+     "thaw-app/tap/thaw@2" # menu bar manager (Ice fork, replaced jordanbaird-ice@beta). Thaw 3 (plain "thaw" cask) needs macOS 27; switch to "thaw" once every Mac is on 27
      "zen"
     ];
 
@@ -89,6 +89,7 @@
       { name = "MateoCerquetella/barik-enhanced"; trusted = true; } # barik-enhanced fork (replaced mocki-toki/formulae, which only provided the now-abandoned barik + emitted a deprecation warning)
       { name = "manaflow-ai/cmux"; trusted = true; } # tap for cmux (shared)
       { name = "nikitabobko/tap"; trusted = true; } # tap for aerospace
+      { name = "thaw-app/tap"; trusted = true; } # tap for thaw@2 (Thaw 2.x for macOS 26)
     ];
 
     masApps = {
