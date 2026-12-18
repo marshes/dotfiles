@@ -3,7 +3,10 @@
 {
   # macos.nix is composed by flake.nix's module list, so it is NOT imported here.
 
-  networking.hostName = "work-laptop";
+  # No networking.hostName here on purpose: Amazon device management (Jamf/ACME) owns this
+  # Mac's name. It set it to the Wi-Fi MAC address; if nix-darwin renamed it, the two would
+  # keep renaming it back and forth, and the rename could break the AD join. The rebuild
+  # alias uses flakeTarget (see flake.nix), not the hostname.
   
   # homebrew.enable + onActivation (autoUpdate/upgrade/cleanup) are set in macos.nix.
   # nix merges these list-valued options across modules, so we only add work-specific

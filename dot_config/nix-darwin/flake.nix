@@ -13,7 +13,7 @@
       # Your existing config - use this for personal machines
       "macos" = nix-darwin.lib.darwinSystem {
         modules = [ ./macos.nix ];
-        specialArgs = { inherit self; };
+        specialArgs = { inherit self; flakeTarget = "macos"; };
       };
       
       # New work laptop config
@@ -22,7 +22,7 @@
           ./macos.nix
           ./work-laptop.nix
         ];
-        specialArgs = { inherit self; };
+        specialArgs = { inherit self; flakeTarget = "work-laptop"; };
       };
 
       # Personal mac mini config
@@ -31,7 +31,7 @@
           ./macos.nix
           ./mac-mini.nix
         ];
-        specialArgs = { inherit self; };
+        specialArgs = { inherit self; flakeTarget = "mac-mini"; };
       };
     };
   };

@@ -1,4 +1,4 @@
-{ pkgs, self, config, ... }:
+{ pkgs, self, config, flakeTarget, ... }:
 
 {
   # General Config
@@ -152,10 +152,11 @@
       alias mkz=mkdircd
 
     # Aliases
-    # Host-dynamic: resolves the flake attr from this machine's LocalHostName, which each
-    # config sets via networking.hostName (work-laptop / mac-mini). Keeps this shared alias
-    # correct on every machine instead of hardcoding one target.
-      alias rebuild='sudo darwin-rebuild switch --flake ~/.config/nix-darwin#$(scutil --get LocalHostName)'
+    # flakeTarget is the darwinConfigurations name, passed in by flake.nix's specialArgs, so
+    # every build hard-wires its own target. Don't derive it from the hostname: Amazon device
+    # management renamed the work Mac to its Wi-Fi MAC address (2026-12-18), and that broke a
+    # `#$(scutil --get LocalHostName)` alias.
+      alias rebuild='sudo darwin-rebuild switch --flake ~/.config/nix-darwin#${flakeTarget}'
       alias cd=z
       alias cat=bat
       alias sublime=subl
