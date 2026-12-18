@@ -54,6 +54,11 @@
       "mas"
     ];
 
+    # TO TRY LATER (noted 2026-12-18; nothing installed yet):
+    #   "dockdoor"  - window peeking / switcher (https://dockdoor.net), to replace alt-tab
+    #   "kiwidesk"  - tiling window manager (https://kiwidesk.kiwicanopy.com)
+    #   tatami      - tiling; not in Homebrew. Two macOS projects use the name:
+    #                 github.com/gakonst/tatami (Zig tiling WM) and github.com/PangMo5/Tatami (BSP workspaces)
     casks = [
      "nikitabobko/tap/aerospace" #trying out hyprspace
      "MateoCerquetella/barik-enhanced/barik-enhanced" # active fork of abandoned mocki-toki/barik; keeps aerospace + original config schema
