@@ -73,6 +73,7 @@
      "rocket"
      "shortcat"
      "shottr"
+     "snapzy" # screenshots + recording + annotation; trialling as a possible shottr replacement
      "spotify"
      "sublime-text"
      "thaw-app/tap/thaw@2" # menu bar manager (Ice fork, replaced jordanbaird-ice@beta). Thaw 3 (plain "thaw" cask) needs macOS 27; switch to "thaw" once every Mac is on 27
